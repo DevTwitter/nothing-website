@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevTwitter — به زودی</title>
+  <meta name="description" content="فعلاً خبری نیست، شاید بعداً خبری شد." />
+  <link rel="icon" type="image/webp" href="./dt-logo.webp" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link
+    href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main class="stage">
+    <header class="brand draggable" id="brandBadge" data-kind="pill" data-label="DEVTWITTER">
+      <span class="brand-dot"></span>
+      <span class="brand-name">DEVTWITTER</span>
+    </header>
+
+    <div class="hero">
+      <div id="scene" aria-hidden="true"></div>
+    </div>
+
+    <section class="content">
+      <p class="eyebrow draggable" id="soonBadge" data-kind="pill" data-label="به زودی" title="من را بکش!">
+        <span class="pulse"></span>
+        به زودی
+      </p>
+      <h1 class="headline">
+        <span class="headline-line draggable" data-kind="text" data-text="فعلا خبری نیست،">فعلا خبری نیست،</span>
+        <span class="headline-line draggable" data-kind="text" data-text="شاید بعدا خبری شد">شاید بعدا خبری شد</span>
+      </h1>
+      <p class="subline">در حال ساختن چیزی تازه‌ایم. فعلا از راه‌های زیر در جریان باش.</p>
+
+      <nav class="socials" aria-label="شبکه‌های اجتماعی">
+        <a
+          class="social"
+          href="https://t.me/DevTwiter"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Telegram — DevTwiter"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M21.94 4.6 18.6 20.2c-.25 1.1-.9 1.38-1.83.86l-5.05-3.72-2.44 2.35c-.27.27-.5.5-1.02.5l.36-5.14 9.36-8.45c.4-.36-.09-.56-.63-.2L5.79 13.2l-4.96-1.55c-1.08-.34-1.1-1.08.22-1.6L20.5 3.03c.9-.33 1.69.2 1.44 1.57Z"
+            />
+          </svg>
+        </a>
+
+        <a
+          class="social"
+          href="https://github.com/DevTwitter"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub — DevTwitter"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M12 .5a12 12 0 0 0-3.79 23.4c.6.1.82-.26.82-.58v-2.23c-3.34.72-4.04-1.41-4.04-1.41-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.96 0-1.32.47-2.39 1.24-3.23-.13-.3-.54-1.53.11-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.65 1.65.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.23 0 4.63-2.8 5.65-5.48 5.95.43.37.82 1.1.82 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z"
+            />
+          </svg>
+        </a>
+
+        <a
+          class="social"
+          href="https://x.com/devtwittir"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="X — devtwittir"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M18.9 2h3.3l-7.2 8.25L23.5 22h-6.6l-5.17-6.76L5.8 22H2.47l7.7-8.8L1.5 2h6.77l4.67 6.18L18.9 2Zm-1.16 18h1.83L7.34 3.9H5.38L17.74 20Z"
+            />
+          </svg>
+        </a>
+      </nav>
+
+      <p class="handles">Telegram&nbsp;·&nbsp;@DevTwiter&nbsp;&nbsp;|&nbsp;&nbsp;GitHub&nbsp;·&nbsp;/DevTwitter&nbsp;&nbsp;|&nbsp;&nbsp;X&nbsp;·&nbsp;/devtwittir</p>
+    </section>
+
+    <footer class="foot">
+      <span>© <span id="year"></span> DevTwitter</span>
+    </footer>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
