@@ -54,6 +54,6 @@ php -S localhost:8000
 
 ## Links
 
-- Telegram: [@DevTwiter](https://t.me/DevTwiter)
+- Telegram: [@DevTwitter](https://t.me/DevTwitter)
 - GitHub: [github.com/DevTwitter](https://github.com/DevTwitter)
 - X: [x.com/devtwittir](https://x.com/devtwittir)
